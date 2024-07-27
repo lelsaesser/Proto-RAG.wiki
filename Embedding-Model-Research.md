@@ -1,5 +1,3 @@
-### This page collects references, blog posts or other relevant data regarding research for the embedding model to use.
-
 ## MTEP embeddings benchmark leaderboard
 https://huggingface.co/spaces/mteb/leaderboard
 
