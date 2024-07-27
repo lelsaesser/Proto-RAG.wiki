@@ -14,3 +14,8 @@ Pros:
 Cons:
 - small input token limit (8192). We need to see if this is sufficient for our needs.
 
+
+If this model is too small for our needs, [stella_en_1.5B_v5](https://huggingface.co/dunzhang/stella_en_1.5B_v5) would be a great alternative.
+It is still small and not too expensive to self host, but allows for very large token limits.
+
+
